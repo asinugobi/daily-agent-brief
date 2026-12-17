@@ -110,3 +110,9 @@ interpreter path are spelled out.
   `max_items`.
 - Citing things it did not read: that rule is in section 0 of the system prompt
   and overrides everything else. Strengthen it there, not in the runner.
+
+## License
+
+Copyright (c) 2026 Obinna Charles Asinugo. All rights reserved.
+
+This is proprietary software. No permission is granted to copy, modify, distribute or use it without written permission. See [LICENSE](LICENSE).
